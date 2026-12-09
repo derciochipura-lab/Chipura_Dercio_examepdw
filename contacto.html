@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHAYPOS SERVICES - Contacto</title>
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>SHAYPOS SERVICES</h1>
+        <p>Assistência e soluções informáticas</p>
+
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="sobre.html">Sobre nós</a>
+            <a href="servicos.html">Serviços</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Entre em contacto connosco</h2>
+
+        <form id="formulario" action="contacto.html" method="get" novalidate>
+
+            <label for="nome">Nome completo:</label>
+            <input type="text" id="nome" name="nome" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="telefone">Telefone:</label>
+            <input type="tel" id="telefone" name="telefone" maxlength="9" required>
+
+            <label for="data">Data de atendimento:</label>
+            <input type="date" id="data" name="data" required>
+
+            <label for="assunto">Serviço pretendido:</label>
+            <select id="assunto" name="assunto" required>
+                <option value="">Escolha um serviço</option>
+                <option value="Reparação">Reparação</option>
+                <option value="Manutenção">Manutenção</option>
+                <option value="Instalação">Instalação</option>
+            </select>
+
+            <label for="mensagem">Breve mensagem:</label>
+            <textarea id="mensagem" name="mensagem" rows="4" required></textarea>
+
+            <button type="submit">Enviar</button>
+
+        </form>
+
+        <h2>Os nossos contactos</h2>
+
+        <p>Email: shayposservices@gmail.com</p>
+        <p>Telefone: 874044437</p>
+    </main>
+
+    <footer>
+        <p>SHAYPOS SERVICES </p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
