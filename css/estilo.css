@@ -1,0 +1,161 @@
+/* Configuração geral */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    color: #333;
+}
+
+
+/* Cabeçalho */
+
+header {
+    background-color: #123456;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+
+/* Menu */
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+
+/* Conteúdo principal */
+
+main {
+    padding: 20px;
+    margin: 20px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+
+/* Títulos */
+
+.titulo {
+    color: #123456;
+}
+
+
+/* Imagens */
+
+.imagens {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.imagens img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+
+/* Tabela */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border: 1px solid #999;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #123456;
+    color: white;
+}
+
+
+/* Formulário */
+
+form {
+    display: grid;
+    gap: 10px;
+}
+
+input,
+select,
+textarea {
+    padding: 10px;
+    border: 1px solid #999;
+    border-radius: 5px;
+}
+
+
+/* Botões */
+
+button {
+    padding: 10px;
+    background-color: #123456;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #2468a0;
+}
+
+
+/* Resultado */
+
+#resultado {
+    color: green;
+    font-weight: bold;
+}
+
+
+/* Rodapé */
+
+footer {
+    background-color: #123456;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+
+/* Adaptação para telemóveis */
+
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+    .imagens {
+        grid-template-columns: 1fr;
+    }
+    main {
+        margin: 10px;
+    }
+}
