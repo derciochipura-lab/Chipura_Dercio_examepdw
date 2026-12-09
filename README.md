@@ -1,9 +1,13 @@
 # SHAYPOS SERVICES — Assistência Informática
 
  **Universidade Licungo -Faculdade de Ciências e Tecnologias**
+ 
  **Nome:** Dércio Filipe Luis Chipura
+ 
  **Curso:** Informática
+ 
  **Cadeira:** Programação e Design Web
+ 
  **Docente:** Daniel Gimo
 
 ## Descrição do projecto
